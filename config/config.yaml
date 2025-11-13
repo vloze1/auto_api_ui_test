@@ -1,0 +1,29 @@
+# 环境配置
+environments:
+  dev:
+    base_url: "http://dev-api.example.com"
+    db:
+      host: "localhost"
+      port: 3306
+      user: "root"
+      password: "password"
+      database: "test_db"
+  test:
+    base_url: "http://test-api.example.com"
+    db:
+      host: "localhost"
+      port: 3306
+      user: "root"
+      password: "password"
+      database: "test_db"
+  prod:
+    base_url: "http://prod-api.example.com"
+    db:
+      host: "localhost"
+      port: 3306
+      user: "root"
+      password: "password"
+      database: "test_db"
+
+# 当前激活的环境
+active_env: "dev"
